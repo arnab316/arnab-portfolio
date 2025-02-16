@@ -14,7 +14,8 @@ interface BlurFadeProps {
   delay?: number;
   yOffset?: number;
   inView?: boolean;
-  inViewMargin?: string;
+  inViewMargin?: `${number}px` | `${number}%`; // Restrict to valid margin values
+
   blur?: string;
 }
 const BlurFade = ({

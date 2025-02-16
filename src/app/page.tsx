@@ -8,6 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { DATA } from "@/data/resume";
 import Link from "next/link";
 import Markdown from "react-markdown";
+import { TypeAnimation } from 'react-type-animation'; 
 
 const BLUR_FADE_DELAY = 0.04;
 
@@ -24,6 +25,7 @@ export default function Page() {
                 yOffset={8}
                 text={`Hi, I'm ${DATA.name.split(" ")[0]} 👋`}
               />
+               
               <BlurFadeText
                 className="max-w-[600px] md:text-xl"
                 delay={BLUR_FADE_DELAY}
@@ -206,15 +208,16 @@ export default function Page() {
                 Get in Touch
               </h2>
               <p className="mx-auto max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                Want to chat? Just shoot me a dm{" "}
+              Want to chat?  Feel free to send me an email with your question{" "}
+
                 <Link
-                  href={DATA.contact.social.X.url}
+                 href="mailto:arnablink3@gmail.com"
+
                   className="text-blue-500 hover:underline"
                 >
-                  with a direct question on twitter
+                  arnablink3@gmail.com
                 </Link>{" "}
-                and I&apos;ll respond whenever I can. I will ignore all
-                soliciting.
+                and I&apos;ll respond whenever I can. 
               </p>
             </div>
           </BlurFade>
