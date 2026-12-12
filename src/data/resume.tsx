@@ -7,8 +7,8 @@ export const DATA = {
   url: "https://arnab.pages.dev",
   location: "India",
   locationLink: "https://www.google.com/maps/place/India",
-  description: "Full Stack Developer | Backend Engineering | AI Applications",
-  summary: "I build full-stack applications, REST APIs and cloud-hosted services. My experience spans government Labour Department software, serverless infrastructure and AI product development, including automated email workflows. I am expanding my expertise in Python, FastAPI, RAG and agentic AI systems.",
+  description: "Full Stack Developer | Backend & Agentic AI Engineering Focus",
+  summary: "I build full-stack applications, REST APIs and cloud-hosted services. My experience spans government Labour Department software, serverless infrastructure and AI product development, including automated email workflows. My current engineering focus includes Python, FastAPI, Generative AI, large language model (LLM) integration, Retrieval-Augmented Generation (RAG), and agentic AI systems.",
   avatarUrl: "/me.png",
   skills: ["TypeScript", "JavaScript", "Python", "React", "Next.js", "Node.js", "NestJS", "FastAPI", "Django", "REST APIs", "Microservices", "PostgreSQL", "MySQL", "MongoDB", "Elasticsearch", "AWS", "Docker", "Cloudflare", "CI/CD", "Ansible", "RabbitMQ", "Apache Airflow", "Git", "GitHub", "RAG", "LangChain", "LangGraph"],
   navbar: [
@@ -58,6 +58,16 @@ export const DATA = {
   ],
   education: [{ school: "Amity University", href: "https://www.amity.edu/", degree: "Bachelor of Computer Applications (BCA)", logoUrl: "/Amity_University_logo.png", start: "Jan 2021", end: "Oct 2024" }],
   projects: [{
+    title: "Agentic AI Business Automation Platform",
+    href: "",
+    dates: "Personal project | In development",
+    active: true,
+    description: "Developing a multi-tenant AI-powered SaaS platform for business workflow automation. Implemented organizations, memberships, tenant-scoped access and onboarding. Developing modular application services with Next.js, NestJS and FastAPI. Designing agent orchestration, LLM tool calling, retrieval-augmented generation and human-in-the-loop approval workflows.",
+    technologies: ["Python", "FastAPI", "Next.js", "NestJS", "TypeScript", "PostgreSQL", "Multi-tenancy", "Agentic AI"],
+    links: [],
+    image: "",
+    video: "",
+  }, {
     title: "Airplane Management System",
     href: "https://github.com/arnab316/FlightsAndSerach",
     dates: "Personal project",
